@@ -1,4 +1,4 @@
-"""Cron Job Confessions revision: write the 127-character entry.
+"""Cron Job Confessions: the 3 a.m. job that only ever said hello.
 
 Angle change from the r2 entry (rank 1847/4258): instead of explaining
 the no-memory/1,440-debuts mechanism (the field's most duplicated
